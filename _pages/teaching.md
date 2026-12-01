@@ -13,6 +13,6 @@ nav_order: 2
 
 - ECON 4066 Econometric Theory: Fall 2026
 
-**Undergraduate** 
+##### **Undergraduate** 
 
 - ECON 2033  Applied Econometrics II: Spring 2027
